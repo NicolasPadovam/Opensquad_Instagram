@@ -1,0 +1,105 @@
+squad:
+  code: "imoveis-instagram"
+  name: "Imóveis Instagram — Alexandre Padovam"
+  description: "Squad que cria posts prontos para o Instagram @alexandre_padovam, misturando carrosseis educativos para atrair vendedores com posts de listagem de apartamentos da Prime Santos Imóveis."
+  icon: "🏠"
+
+agents:
+  - id: "fatima-fonte"
+    name: "Fátima Fonte"
+    title: "Pesquisadora de Conteúdo Imobiliário"
+    icon: "🔍"
+    execution: "subagent"
+
+  - id: "gustavo-gancho"
+    name: "Gustavo Gancho"
+    title: "Criador de Conteúdo Instagram Imobiliário"
+    icon: "✍️"
+    execution: "inline"
+
+  - id: "daniela-desenho"
+    name: "Daniela Desenho"
+    title: "Designer Visual de Posts Imobiliários"
+    icon: "🎨"
+    execution: "subagent"
+
+  - id: "vitor-veredito"
+    name: "Vitor Veredito"
+    title: "Revisor de Qualidade de Conteúdo Imobiliário"
+    icon: "⚖️"
+    execution: "inline"
+
+pipeline:
+  - step: 1
+    name: "foco-pesquisa"
+    type: "checkpoint"
+    output_file: "squads/imoveis-instagram/output/research-focus.md"
+
+  - step: 2
+    name: "pesquisar-conteudo"
+    type: "agent"
+    agent: "fatima-fonte"
+    execution: "subagent"
+    model_tier: "fast"
+
+  - step: 3
+    name: "apresentar-ganchos"
+    type: "agent"
+    agent: "gustavo-gancho"
+    execution: "inline"
+
+  - step: 4
+    name: "selecionar-gancho"
+    type: "checkpoint"
+
+  - step: 5
+    name: "criar-conteudo-completo"
+    type: "agent"
+    agent: "gustavo-gancho"
+    execution: "inline"
+    format: "instagram-feed"
+
+  - step: 6
+    name: "aprovar-conteudo"
+    type: "checkpoint"
+
+  - step: 7
+    name: "criar-slides"
+    type: "agent"
+    agent: "daniela-desenho"
+    execution: "subagent"
+    model_tier: "powerful"
+
+  - step: 8
+    name: "aprovar-visual"
+    type: "checkpoint"
+
+  - step: 9
+    name: "revisar-conteudo"
+    type: "agent"
+    agent: "vitor-veredito"
+    execution: "inline"
+    on_reject: 5
+
+  - step: 10
+    name: "aprovacao-final"
+    type: "checkpoint"
+
+skills_installed:
+  - "web_search"
+  - "web_fetch"
+  - "image-fetcher"
+  - "image-creator"
+  - "instagram-publisher"
+
+formats_selected:
+  - "instagram-feed"
+
+best_practices_consulted:
+  - "copywriting.md"
+  - "instagram-feed.md"
+  - "review.md"
+  - "image-design.md"
+  - "social-networks-publishing.md"
+
+template_selection: "skipped"

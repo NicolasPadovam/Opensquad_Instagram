@@ -1,0 +1,82 @@
+name: "Pipeline — Imóveis Instagram"
+squad: "imoveis-instagram"
+version: "1.0.0"
+
+steps:
+  - step: 1
+    name: "foco-pesquisa"
+    file: "pipeline/steps/step-01-foco-pesquisa.md"
+    type: checkpoint
+    output_file: "squads/imoveis-instagram/output/research-focus.md"
+
+  - step: 2
+    name: "pesquisar-conteudo"
+    file: "pipeline/steps/step-02-pesquisar-conteudo.md"
+    type: agent
+    agent: "fatima-fonte"
+    execution: subagent
+    input_file: "squads/imoveis-instagram/output/research-focus.md"
+    output_file: "squads/imoveis-instagram/output/research-output.md"
+    model_tier: fast
+
+  - step: 3
+    name: "apresentar-ganchos"
+    file: "pipeline/steps/step-03-apresentar-ganchos.md"
+    type: agent
+    agent: "gustavo-gancho"
+    execution: inline
+    input_file: "squads/imoveis-instagram/output/research-output.md"
+
+  - step: 4
+    name: "selecionar-gancho"
+    file: "pipeline/steps/step-04-selecionar-gancho.md"
+    type: checkpoint
+
+  - step: 5
+    name: "criar-conteudo-completo"
+    file: "pipeline/steps/step-05-criar-conteudo-completo.md"
+    type: agent
+    agent: "gustavo-gancho"
+    execution: inline
+    format: instagram-feed
+    output_file: "squads/imoveis-instagram/output/content-draft.md"
+
+  - step: 6
+    name: "aprovar-conteudo"
+    file: "pipeline/steps/step-06-aprovar-conteudo.md"
+    type: checkpoint
+
+  - step: 7
+    name: "criar-slides"
+    file: "pipeline/steps/step-07-criar-slides.md"
+    type: agent
+    agent: "daniela-desenho"
+    execution: subagent
+    input_file: "squads/imoveis-instagram/output/content-draft.md"
+    output_file: "squads/imoveis-instagram/output/images/"
+    model_tier: powerful
+
+  - step: 8
+    name: "aprovar-visual"
+    file: "pipeline/steps/step-08-aprovar-visual.md"
+    type: checkpoint
+
+  - step: 9
+    name: "revisar-conteudo"
+    file: "pipeline/steps/step-09-revisar-conteudo.md"
+    type: agent
+    agent: "vitor-veredito"
+    execution: inline
+    on_reject: 5
+
+  - step: 10
+    name: "aprovacao-final"
+    file: "pipeline/steps/step-10-aprovacao-final.md"
+    type: checkpoint
+
+checkpoints:
+  - step-01-foco-pesquisa
+  - step-04-selecionar-gancho
+  - step-06-aprovar-conteudo
+  - step-08-aprovar-visual
+  - step-10-aprovacao-final

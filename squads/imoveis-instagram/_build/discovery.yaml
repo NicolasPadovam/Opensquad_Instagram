@@ -1,0 +1,31 @@
+squad_code: "imoveis-instagram"
+purpose: "Criar e publicar conteúdo no Instagram @alexandre_padovam, misturando carrosseis de engajamento voltados para proprietários que querem vender imóveis, com posts de listagem de apartamentos usando fotos e informações reais do site da Prime Santos Imóveis."
+domain: "content"
+
+company:
+  name: "Prime Santos Imóveis / Alexandre Padovam"
+  tone: "Profissional, acessível e orientado ao cliente. Educativo e consultivo."
+  products: "Compra, venda, aluguel de imóveis residenciais e comerciais em Santos e litoral paulista. Lançamentos, financiamento, consultoria imobiliária."
+
+language: "Português (Brasil)"
+
+context:
+  audience: "Proprietários que querem vender imóveis em Santos e litoral de SP. Posicionamento diferenciado: foco em atrair vendedores, não apenas compradores."
+  platforms: "Instagram @alexandre_padovam"
+  tone: "Educativo e consultivo"
+  content_mix:
+    - "Carrosseis de engajamento: dicas, insights de mercado e educação para quem quer vender imóvel"
+    - "Posts de listagem: fotos + informações dos apartamentos cadastrados no site primesantosimoveis.com.br"
+  data_source: "Site da Prime Santos Imóveis (https://primesantosimoveis.com.br) — fotos e informações dos imóveis já cadastrados pelo Alexandre"
+
+tools_needed:
+  - "image-fetcher"
+  - "image-creator"
+  - "instagram-publisher"
+
+investigation:
+  enabled: false
+  profiles: []
+
+target_formats:
+  - "instagram-feed"

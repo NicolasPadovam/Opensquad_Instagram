@@ -1,0 +1,25 @@
+name: "Imóveis Instagram — Alexandre Padovam"
+code: "imoveis-instagram"
+description: "Cria posts prontos para o Instagram @alexandre_padovam: carrosseis educativos para atrair vendedores de imóveis + posts de listagem de apartamentos da Prime Santos Imóveis."
+icon: "🏠"
+version: "1.0.0"
+
+skills:
+  - web_search
+  - web_fetch
+  - image-fetcher
+  - image-creator
+  - instagram-publisher
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md
+
+pipeline: pipeline/pipeline.yaml
+
+memory: _memory/memories.md
+runs: _memory/runs.md

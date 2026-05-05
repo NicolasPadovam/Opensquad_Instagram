@@ -1,0 +1,5 @@
+id,name,title,icon,execution,path
+fatima-fonte,Fátima Fonte,Pesquisadora de Conteúdo Imobiliário,🔍,subagent,./agents/fatima-fonte.agent.md
+gustavo-gancho,Gustavo Gancho,Criador de Conteúdo Instagram Imobiliário,✍️,inline,./agents/gustavo-gancho.agent.md
+daniela-desenho,Daniela Desenho,Designer Visual de Posts Imobiliários,🎨,subagent,./agents/daniela-desenho.agent.md
+vitor-veredito,Vitor Veredito,Revisor de Qualidade de Conteúdo Imobiliário,⚖️,inline,./agents/vitor-veredito.agent.md

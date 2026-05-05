@@ -1,0 +1,43 @@
+{
+  "squad": "imoveis-instagram",
+  "status": "running",
+  "step": { "current": 7, "total": 10, "label": "criar-slides" },
+  "agents": [
+    {
+      "id": "fatima-fonte",
+      "name": "Fátima Fonte",
+      "icon": "🔍",
+      "status": "done",
+      "desk": { "col": 1, "row": 1 }
+    },
+    {
+      "id": "gustavo-gancho",
+      "name": "Gustavo Gancho",
+      "icon": "✍️",
+      "status": "done",
+      "desk": { "col": 2, "row": 1 }
+    },
+    {
+      "id": "daniela-desenho",
+      "name": "Daniela Desenho",
+      "icon": "🎨",
+      "status": "working",
+      "desk": { "col": 3, "row": 1 }
+    },
+    {
+      "id": "vitor-veredito",
+      "name": "Vitor Veredito",
+      "icon": "⚖️",
+      "status": "idle",
+      "desk": { "col": 1, "row": 2 }
+    }
+  ],
+  "handoff": {
+    "from": "gustavo-gancho",
+    "to": "daniela-desenho",
+    "message": "9 slides aprovados entregues para design visual",
+    "completedAt": "2026-05-05T20:33:30Z"
+  },
+  "startedAt": "2026-05-05T20:30:23Z",
+  "updatedAt": "2026-05-05T20:33:30Z"
+}
