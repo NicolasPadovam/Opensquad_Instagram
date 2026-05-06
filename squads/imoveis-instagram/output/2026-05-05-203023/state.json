@@ -1,7 +1,7 @@
 {
   "squad": "imoveis-instagram",
-  "status": "running",
-  "step": { "current": 7, "total": 10, "label": "criar-slides" },
+  "status": "completed",
+  "step": { "current": 10, "total": 10, "label": "aprovacao-final" },
   "agents": [
     {
       "id": "fatima-fonte",
@@ -21,7 +21,7 @@
       "id": "daniela-desenho",
       "name": "Daniela Desenho",
       "icon": "🎨",
-      "status": "working",
+      "status": "done",
       "desk": { "col": 3, "row": 1 }
     },
     {

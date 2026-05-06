@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Fale comigo
+    - heading "Quer conhecer este apartamento ou simular o financiamento?" [level=2] [ref=e5]
+    - paragraph [ref=e7]: Me manda uma mensagem. Atendo no direct e no WhatsApp.
+    - generic [ref=e8]:
+      - generic [ref=e9]: Direct
+      - generic [ref=e10]: WhatsApp
+  - generic [ref=e12]:
+    - generic [ref=e13]: "@alexandre_padovam"
+    - generic [ref=e14]: CRECI 80543-F

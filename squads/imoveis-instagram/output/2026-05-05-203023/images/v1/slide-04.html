@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+  background-color: #1B2A4A;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+}
+
+.bg-texture {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(201,168,76,0.07) 0%, transparent 45%),
+    radial-gradient(ellipse at 15% 85%, rgba(201,168,76,0.04) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.header {
+  position: absolute;
+  top: 64px;
+  right: 72px;
+}
+
+.handle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 0.02em;
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 140px 72px 120px;
+}
+
+.tag {
+  font-size: 24px;
+  font-weight: 500;
+  color: #C9A84C;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+.separator {
+  width: 80px;
+  height: 4px;
+  background-color: #C9A84C;
+  margin-bottom: 44px;
+}
+
+.headline {
+  font-size: 48px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-bottom: 48px;
+}
+
+.headline .accent {
+  color: #C9A84C;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(201,168,76,0.25);
+  margin-bottom: 44px;
+}
+
+.body-text {
+  font-size: 34px;
+  font-weight: 500;
+  color: #8A9BB8;
+  line-height: 1.65;
+}
+
+.body-text .highlight {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.insight-box {
+  margin-top: 52px;
+  border-left: 4px solid #C9A84C;
+  padding: 32px 40px;
+  background: rgba(201,168,76,0.06);
+}
+
+.insight-text {
+  font-size: 30px;
+  font-weight: 500;
+  color: #C9A84C;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.footer {
+  position: absolute;
+  bottom: 64px;
+  left: 72px;
+  right: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+
+.footer-dot {
+  width: 6px;
+  height: 6px;
+  background: #C9A84C;
+  border-radius: 50%;
+}
+</style>
+</head>
+<body>
+  <div class="bg-texture"></div>
+
+  <div class="header">
+    <span class="handle">@alexandre_padovam</span>
+  </div>
+
+  <div class="content">
+    <div class="tag">Suíte Master</div>
+    <div class="separator"></div>
+    <h2 class="headline">
+      <span class="accent">Suíte</span> master com banheiro privativo e armários <span class="accent">planejados</span>
+    </h2>
+    <div class="divider"></div>
+    <p class="body-text">
+      Banheiro privativo com box, <span class="highlight">armários planejados</span> e mesma orientação solar do apartamento.<br><br>
+      Dormitórios <span class="highlight">planejados</span> reduzem o tempo de negociação porque o comprador visualiza o imóvel pronto para morar, sem precisar orçar reformas antes de fechar.
+    </p>
+    <div class="insight-box">
+      <p class="insight-text">"Imóvel pronto para morar fecha mais rápido — o comprador já se imagina dentro."</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-text">Prime Santos Imóveis</span>
+    <div class="footer-dot"></div>
+    <span class="footer-text">Santos · SP</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 1080px; height: 1440px; overflow: hidden;
+      font-family: 'Montserrat', sans-serif;
+      background-image: url('http://localhost:8765/foto-suite.jpg');
+      background-size: cover; background-position: center;
+      position: relative;
+    }
+    .overlay {
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to bottom, rgba(27,42,74,0.72) 0%, rgba(27,42,74,0.62) 45%, rgba(27,42,74,0.88) 100%);
+    }
+    .content {
+      position: relative; z-index: 1;
+      padding: 64px 72px; height: 100%;
+      display: flex; flex-direction: column;
+    }
+    .handle { color: #C9A84C; font-size: 28px; font-weight: 700; text-align: right; }
+    .spacer { flex-grow: 1; }
+    .headline { color: #fff; font-size: 48px; font-weight: 700; line-height: 1.2; }
+    .divider { width: 80px; height: 4px; background: #C9A84C; margin: 32px 0; }
+    .body-text { color: #fff; font-size: 34px; font-weight: 500; line-height: 1.55; }
+    .accent { color: #C9A84C; }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <div class="handle">@alexandre_padovam</div>
+    <div class="spacer"></div>
+    <h2 class="headline">Suíte master com banheiro privativo e armários planejados</h2>
+    <div class="divider"></div>
+    <p class="body-text">Banheiro privativo com box, <span class="accent">armários planejados</span>. Dormitórios planejados reduzem o tempo de negociação — o comprador visualiza o imóvel pronto para morar.</p>
+  </div>
+</body>
+</html>

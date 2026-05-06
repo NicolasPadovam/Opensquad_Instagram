@@ -1,0 +1,16 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: "@alexandre_padovam"
+  - generic [ref=e4]:
+    - generic [ref=e5]: Sala + Varanda
+    - heading "Sala integrada com varanda e vista totalmente livre" [level=2] [ref=e7]
+    - paragraph [ref=e9]:
+      - text: A integração sala-varanda amplia a percepção de espaço e transforma a experiência de morar.
+      - text: Excelente posição de sol da manhã, vista totalmente livre, sem prédios bloqueando.
+      - text: No mercado de Santos, essa combinação é cada vez mais rara em apartamentos com essa metragem e nessa faixa de preço.
+    - generic [ref=e10]:
+      - generic [ref=e11]: Vista livre
+      - generic [ref=e12]: Sol da manhã
+      - generic [ref=e13]: Varanda integrada
+  - generic [ref=e14]:
+    - generic [ref=e15]: Prime Santos Imóveis
+    - generic [ref=e17]: Santos · SP

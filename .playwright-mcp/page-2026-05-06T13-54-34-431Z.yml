@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: "@alexandre_padovam"
+  - generic [ref=e4]:
+    - generic [ref=e5]: Segundo Quarto
+    - heading "Segundo quarto bem dimensionado para hóspedes ou home office" [level=2] [ref=e7]
+    - paragraph [ref=e9]: Com o crescimento do trabalho remoto, compradores vindos da Capital valorizam cada vez mais a possibilidade de ter um espaço dedicado, sem precisar de um apartamento de 3 quartos com custo maior.
+    - generic [ref=e10]:
+      - generic [ref=e13]: Home office
+      - generic [ref=e16]: Quarto de hóspedes
+      - generic [ref=e19]: Quarto de criança
+  - generic [ref=e20]:
+    - generic [ref=e21]: Prime Santos Imóveis
+    - generic [ref=e23]: Santos · SP

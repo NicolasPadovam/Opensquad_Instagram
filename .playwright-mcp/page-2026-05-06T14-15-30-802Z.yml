@@ -1,0 +1,708 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - navigation [ref=e2]:
+      - list [ref=e3]:
+        - listitem [ref=e4]:
+          - link [ref=e5] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e6]:
+          - link "Home" [ref=e7] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e8]:
+          - link "Sobre a Prime Santos" [ref=e9] [cursor=pointer]:
+            - /url: /sobre/
+        - listitem [ref=e10]:
+          - link "Trabalhe conosco" [ref=e11] [cursor=pointer]:
+            - /url: /trabalhe-conosco/
+        - listitem [ref=e12]:
+          - link "Encontre Meu Imóvel" [ref=e13] [cursor=pointer]:
+            - /url: /encontre-meu-imovel/
+        - listitem [ref=e14]:
+          - link "Anunciar Imóvel" [ref=e15] [cursor=pointer]:
+            - /url: /anunciar-imovel/
+        - listitem [ref=e16]:
+          - link "Meus Favoritos" [ref=e17] [cursor=pointer]:
+            - /url: /favoritos/
+        - listitem [ref=e18]:
+          - link "Simular Financiamento" [ref=e19] [cursor=pointer]:
+            - /url: /simulador/
+        - listitem [ref=e20]:
+          - link "Cadastro Locação" [ref=e21] [cursor=pointer]:
+            - /url: /cadastro/
+        - listitem [ref=e22]:
+          - link "Contato" [ref=e23] [cursor=pointer]:
+            - /url: /contato/
+        - listitem [ref=e24]:
+          - generic [ref=e25]:
+            - text: "Idioma:"
+            - img [ref=e26]
+            - img [ref=e27]
+            - img [ref=e28]
+            - img [ref=e29]
+            - img [ref=e30]
+            - img [ref=e31]
+        - listitem [ref=e32]:
+          - link " (13) 3385-2627" [ref=e33] [cursor=pointer]:
+            - /url: tel:+551333852627
+            - generic [ref=e34]: 
+            - text: (13) 3385-2627
+        - listitem [ref=e35]:
+          - link " (11) 94399-2117" [ref=e36] [cursor=pointer]:
+            - /url: "https://api.whatsapp.com/send?l=pt_BR&phone=5511943992117\n&text=Oi, estou no site da Prime Santos Imóveis pode me ajudar?"
+            - generic [ref=e37]: 
+            - text: (11) 94399-2117
+        - text:  
+    - generic [ref=e38]:
+      - link "Imobiliária em Santos - Prime Santos" [ref=e39] [cursor=pointer]:
+        - /url: https://primesantosimoveis.com.br
+        - img "Imobiliária em Santos - Prime Santos" [ref=e40]
+      - generic [ref=e41]:
+        - link " (13) 3385-2627" [ref=e42] [cursor=pointer]:
+          - /url: tel:+551333852627
+          - generic [ref=e43]: 
+          - text: (13) 3385-2627
+        - link " (11) 94399-2117" [ref=e45] [cursor=pointer]:
+          - /url: "https://api.whatsapp.com/send?l=pt_BR&phone=5511943992117\n&text=Oi, estou no site da Prime Santos Imóveis pode me ajudar?"
+          - generic [ref=e46]: 
+          - text: (11) 94399-2117
+      - generic [ref=e47]:
+        - link " Meus Favoritos" [ref=e48] [cursor=pointer]:
+          - /url: https://primesantosimoveis.com.br/favoritos
+          - generic [ref=e49]: 
+          - text: Meus Favoritos
+        - text:  
+        - link "" [ref=e50] [cursor=pointer]:
+          - /url: https://www.facebook.com/primesantosimoveis/
+          - generic [ref=e51]: 
+        - link "" [ref=e52] [cursor=pointer]:
+          - /url: https://www.instagram.com/primesantosimoveis/
+          - generic [ref=e53]: 
+      - generic [ref=e55]: 
+  - generic [ref=e58]:
+    - generic [ref=e60]:
+      - text: "Cookies: a gente guarda estatísticas de visitas para melhorar sua experiência de navegação, saiba mais em nossa"
+      - link "política de privacidade" [ref=e61] [cursor=pointer]:
+        - /url: /privacidade
+      - text: .
+    - button "OK" [ref=e63] [cursor=pointer]
+  - main [ref=e64]:
+    - generic [ref=e65]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - heading "Apartamento 2 Quartos Marapé 90m²" [level=1] [ref=e70]
+            - paragraph [ref=e71]: Marapé - Santos/Sp
+          - generic [ref=e73]:
+            - text: Venda
+            - generic [ref=e74]: R$ 1.099.000,00
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - text: + Condomínio R$ 1.050,00
+              - generic [ref=e77] [cursor=pointer]: 
+            - generic [ref=e78]:
+              - text: + IPTU R$ 387,00
+              - generic [ref=e79] [cursor=pointer]: 
+        - generic [ref=e81]:
+          - generic [ref=e82]: "CÓDIGO: 15773"
+          - link "Favorito" [ref=e84] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e85]: 
+            - text: Favorito
+      - listbox [ref=e87] [cursor=pointer]:
+        - button "Visualizar Fotos" [ref=e95]
+        - link " Vídeo" [ref=e97]:
+          - /url: "#section-video"
+          - generic [ref=e98]: 
+          - text: Vídeo
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - generic [ref=e105]: 
+          - generic [ref=e106]: "15773"
+          - generic [ref=e107]: Código
+        - generic [ref=e108]:
+          - generic [ref=e109]: 
+          - generic [ref=e110]: "2"
+          - generic [ref=e111]: Quartos
+        - generic [ref=e112]:
+          - generic [ref=e113]: 
+          - generic [ref=e114]: "1"
+          - generic [ref=e115]: Suite
+        - generic [ref=e116]:
+          - generic [ref=e117]: 
+          - generic [ref=e118]: "2"
+          - generic [ref=e119]: Banheiros
+        - generic [ref=e120]:
+          - generic [ref=e121]: 
+          - generic [ref=e122]: "1"
+          - generic [ref=e123]: Vaga
+        - generic [ref=e124]:
+          - generic [ref=e125]: 
+          - generic [ref=e126]:
+            - text: 90 m
+            - superscript [ref=e127]: "2"
+          - generic [ref=e128]: Privativos
+        - generic [ref=e129]:
+          - generic [ref=e130]: 
+          - generic [ref=e131]: "95"
+          - generic [ref=e132]: Visualizações
+      - generic [ref=e133]:
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - heading "Apartamento 2 Quartos a Venda em Santos - Sp" [level=2] [ref=e138]
+            - generic [ref=e141]:
+              - generic [ref=e142]: 
+              - text: .Pet Friendly
+            - paragraph [ref=e143]:
+              - text: Encante-se com este belíssimo apartamento, ideal para quem valoriza conforto, praticidade e um toque de modernidade em cada detalhe.
+              - text: Com excelente posição de sol da manhã, o imóvel oferece ambientes iluminados e agradáveis ao longo do dia. São 2 dormitórios, sendo 1 suíte, todos com planejados de muito bom gosto, que unem elegância e funcionalidade.
+              - text: A sala integrada à varanda, com vista totalmente livre, é um verdadeiro destaque — um espaço encantador, perfeito para criar um ambiente acolhedor e relaxante, que certamente se tornará o seu cantinho preferido da casa.
+              - text: O apartamento conta ainda com 1 vaga de garagem demarcada, trazendo mais comodidade e segurança para o seu dia a dia.
+              - text: Uma oportunidade única para viver com estilo e qualidade. Agende sua visita e venha se apaixonar!
+              - text: Marapé
+              - text: Tradicionalmente familiar, suas ruas são marcadas pela tranquilidade e predominância de casas, sobrados e os edifícios com três andares, tão característicos de Santos. A paróquia São Judas Tadeu é uma de suas maiores referências, construída na década de 50. Nos últimos anos, toda essa tranquilidade despertou o interesse de investidores que iniciaram a construção de modernos condomínios com lazer, valorizando ainda mais o bairro.
+          - generic [ref=e144]:
+            - heading "Características" [level=3] [ref=e145]
+            - paragraph [ref=e146]:
+              - generic [ref=e147]: 
+              - text: Ar Condicionado
+            - paragraph [ref=e148]:
+              - generic [ref=e149]: 
+              - text: Área de Serviço
+            - paragraph [ref=e150]:
+              - generic [ref=e151]: 
+              - text: Dormitório com Armário
+            - paragraph [ref=e152]:
+              - generic [ref=e153]: 
+              - text: Cozinha com Armário
+            - paragraph [ref=e154]:
+              - generic [ref=e155]: 
+              - text: Banheiro com Box
+            - paragraph [ref=e156]:
+              - generic [ref=e157]: 
+              - text: Sol Da Manhã
+            - paragraph [ref=e158]:
+              - generic [ref=e159]: 
+              - text: Aquecedor A Gás
+          - generic [ref=e160]:
+            - heading "Infraestrutura" [level=3] [ref=e161]
+            - paragraph [ref=e162]:
+              - generic [ref=e163]: 
+              - text: Academia
+            - paragraph [ref=e164]:
+              - generic [ref=e165]: 
+              - text: Água Individual
+            - paragraph [ref=e166]:
+              - generic [ref=e167]: 
+              - text: Elevador
+            - paragraph [ref=e168]:
+              - generic [ref=e169]: 
+              - text: Interfone
+            - paragraph [ref=e170]:
+              - generic [ref=e171]: 
+              - text: Piscina
+            - paragraph [ref=e172]:
+              - generic [ref=e173]: 
+              - text: Churrasqueira
+            - paragraph [ref=e174]:
+              - generic [ref=e175]: 
+              - text: Gás Canalizado
+            - paragraph [ref=e176]:
+              - generic [ref=e177]: 
+              - text: Salão de Festas
+            - paragraph [ref=e178]:
+              - generic [ref=e179]: 
+              - text: Espaço Gourmet
+        - generic [ref=e183]:
+          - heading "Apartamento 2 Quartos a Venda em Santos - Sp" [level=2] [ref=e184]
+          - list [ref=e187]:
+            - listitem [ref=e188]:
+              - figure [ref=e190] [cursor=pointer]
+        - generic [ref=e196]:
+          - paragraph [ref=e198]: Financie este imóvel com a Prime Santos Imóveis e esqueça a necessidade de ir até um banco para aprovar seu crédito.
+          - generic [ref=e200] [cursor=pointer]: SIMULAR FINANCIAMENTO
+        - generic [ref=e205]:
+          - paragraph [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: 
+              - text: Marapé - Santos/Sp
+          - iframe [ref=e210]:
+            - link "Abrir no Maps (abre em uma nova guia)" [ref=f3e4] [cursor=pointer]:
+              - /url: undefined
+              - text: Abrir no Maps
+              - img [ref=f3e6]
+        - generic [ref=e211]:
+          - generic [ref=e213]:
+            - link "ENTRAR EM CONTATO" [ref=e215] [cursor=pointer]:
+              - /url: "#imovel-contato"
+            - link "FAZER PROPOSTA" [ref=e217] [cursor=pointer]:
+              - /url: /cadastro-de-proposta?codigo_imovel=15773
+            - link " Compartilhar" [ref=e219] [cursor=pointer]:
+              - /url: "#modal-compartilhar"
+              - generic [ref=e220]: 
+              - text: Compartilhar
+            - link " Favoritar" [ref=e222] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e223]: 
+              - text: Favoritar
+          - text:           
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - heading " INDICADOS PARA VOCÊ" [level=2] [ref=e230]:
+          - generic [ref=e231]: 
+          - text: INDICADOS PARA VOCÊ
+        - generic:
+          - button [ref=e232] [cursor=pointer]:
+            - generic [ref=e233]: 
+          - button [ref=e234] [cursor=pointer]:
+            - generic [ref=e235]: 
+        - generic [ref=e238]:
+          - generic [ref=e241]:
+            - link [ref=e243] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/11243/apartamento-3-quartos-aparecida-santos/
+            - generic [ref=e245]:
+              - generic [ref=e246]:
+                - link "Apartamento 3 Quartos Aparecida 164m²" [ref=e247] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/11243/apartamento-3-quartos-aparecida-santos/
+                  - heading "Apartamento 3 Quartos Aparecida 164m²" [level=3] [ref=e248]
+                - link "Aparecida - Santos/Sp" [ref=e249] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/11243/apartamento-3-quartos-aparecida-santos/
+                  - paragraph [ref=e250]: Aparecida - Santos/Sp
+                - paragraph [ref=e251]: "Cód.: 11243"
+              - button "" [ref=e252] [cursor=pointer]:
+                - generic [ref=e253]: 
+              - generic [ref=e254]:
+                - generic [ref=e255]:
+                  - generic [ref=e256]: 
+                  - generic [ref=e257]: "3"
+                  - generic [ref=e258]: Quartos
+                - generic [ref=e259]:
+                  - generic [ref=e260]: 
+                  - generic [ref=e261]: "1"
+                  - generic [ref=e262]: Suíte
+                - generic [ref=e263]:
+                  - generic [ref=e264]: 
+                  - generic [ref=e265]: "1"
+                  - generic [ref=e266]: Vaga
+                - generic [ref=e267]:
+                  - generic [ref=e268]: 
+                  - generic [ref=e269]: 164m²
+                  - generic [ref=e270]: Privat.
+              - generic [ref=e271]:
+                - generic [ref=e273]:
+                  - text: Venda
+                  - generic [ref=e274]: R$ 970.000,00
+                - generic [ref=e275]:
+                  - generic [ref=e276]: + Condomínio R$ 1.768,00
+                  - generic [ref=e277]: + IPTU R$ 251,00
+              - text:    
+              - link "SABER MAIS" [ref=e278] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/11243/apartamento-3-quartos-aparecida-santos/
+          - generic [ref=e281]:
+            - link [ref=e283] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/10594/apartamento-3-quartos-gonzaga-santos/
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - link "Apartamento 3 Quartos Gonzaga 185m²" [ref=e287] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/10594/apartamento-3-quartos-gonzaga-santos/
+                  - heading "Apartamento 3 Quartos Gonzaga 185m²" [level=3] [ref=e288]
+                - link "Gonzaga - Santos/Sp" [ref=e289] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/10594/apartamento-3-quartos-gonzaga-santos/
+                  - paragraph [ref=e290]: Gonzaga - Santos/Sp
+                - paragraph [ref=e291]: "Cód.: 10594"
+              - button "" [ref=e292] [cursor=pointer]:
+                - generic [ref=e293]: 
+              - generic [ref=e294]:
+                - generic [ref=e295]:
+                  - generic [ref=e296]: 
+                  - generic [ref=e297]: "3"
+                  - generic [ref=e298]: Quartos
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 
+                  - generic [ref=e301]: "1"
+                  - generic [ref=e302]: Suíte
+                - generic [ref=e303]:
+                  - generic [ref=e304]: 
+                  - generic [ref=e305]: "2"
+                  - generic [ref=e306]: Vagas
+                - generic [ref=e307]:
+                  - generic [ref=e308]: 
+                  - generic [ref=e309]: 185m²
+                  - generic [ref=e310]: Privat.
+              - generic [ref=e311]:
+                - generic [ref=e313]:
+                  - text: Venda
+                  - generic [ref=e314]: R$ 1.300.000,00
+                - generic [ref=e315]:
+                  - generic [ref=e316]: + Condomínio R$ 2.802,52
+                  - generic [ref=e317]: + IPTU R$ 726,06
+              - text:    
+              - link "SABER MAIS" [ref=e318] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/10594/apartamento-3-quartos-gonzaga-santos/
+          - generic [ref=e321]:
+            - link [ref=e323] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/6251/apartamento-3-quartos-gonzaga-santos/
+            - generic [ref=e325]:
+              - generic [ref=e326]:
+                - link "Apartamento 3 Quartos Gonzaga 137m²" [ref=e327] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/6251/apartamento-3-quartos-gonzaga-santos/
+                  - heading "Apartamento 3 Quartos Gonzaga 137m²" [level=3] [ref=e328]
+                - link "Gonzaga - Santos/Sp" [ref=e329] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/6251/apartamento-3-quartos-gonzaga-santos/
+                  - paragraph [ref=e330]: Gonzaga - Santos/Sp
+                - paragraph [ref=e331]: "Cód.: 6251"
+              - button "" [ref=e332] [cursor=pointer]:
+                - generic [ref=e333]: 
+              - generic [ref=e334]:
+                - generic [ref=e335]:
+                  - generic [ref=e336]: 
+                  - generic [ref=e337]: "3"
+                  - generic [ref=e338]: Quartos
+                - generic [ref=e339]:
+                  - generic [ref=e340]: 
+                  - generic [ref=e341]: "1"
+                  - generic [ref=e342]: Suíte
+                - generic [ref=e343]:
+                  - generic [ref=e344]: 
+                  - generic [ref=e345]: "1"
+                  - generic [ref=e346]: Vaga
+                - generic [ref=e347]:
+                  - generic [ref=e348]: 
+                  - generic [ref=e349]: 137m²
+                  - generic [ref=e350]: Privat.
+              - generic [ref=e351]:
+                - generic [ref=e353]:
+                  - text: Venda
+                  - generic [ref=e354]: R$ 1.225.000,00
+                - generic [ref=e355]:
+                  - generic [ref=e356]: + Condomínio R$ 1.230,00
+                  - generic [ref=e357]: + IPTU R$ 240,00
+              - text:    
+              - link "SABER MAIS" [ref=e358] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/6251/apartamento-3-quartos-gonzaga-santos/
+          - generic [ref=e361]:
+            - link "Lançamento" [ref=e363] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/9188/apartamento-2-quartos-castell-di-indaia-gonzaga-santos/
+              - generic [ref=e365]: Lançamento
+            - generic [ref=e367]:
+              - generic [ref=e368]:
+                - link "Apartamento 2 Quartos Gonzaga 87m²" [ref=e369] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9188/apartamento-2-quartos-castell-di-indaia-gonzaga-santos/
+                  - heading "Apartamento 2 Quartos Gonzaga 87m²" [level=3] [ref=e370]
+                - link "Gonzaga - Santos/Sp" [ref=e371] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9188/apartamento-2-quartos-castell-di-indaia-gonzaga-santos/
+                  - paragraph [ref=e372]: Gonzaga - Santos/Sp
+                - paragraph [ref=e373]: "Cód.: 9188"
+              - button "" [ref=e374] [cursor=pointer]:
+                - generic [ref=e375]: 
+              - generic [ref=e376]:
+                - generic [ref=e377]:
+                  - generic [ref=e378]: 
+                  - generic [ref=e379]: "2"
+                  - generic [ref=e380]: Quartos
+                - generic [ref=e381]:
+                  - generic [ref=e382]: 
+                  - generic [ref=e383]: "2"
+                  - generic [ref=e384]: Suítes
+                - generic [ref=e385]:
+                  - generic [ref=e386]: 
+                  - generic [ref=e387]: "1"
+                  - generic [ref=e388]: Vaga
+                - generic [ref=e389]:
+                  - generic [ref=e390]: 
+                  - generic [ref=e391]: 87m²
+                  - generic [ref=e392]: Privat.
+              - generic [ref=e393]:
+                - generic [ref=e395]:
+                  - text: Venda
+                  - generic [ref=e396]: R$ 1.280.000,00
+                - generic [ref=e397]:
+                  - generic [ref=e398]: + Condomínio R$ 850,00
+                  - generic [ref=e399]: + IPTU R$ 400,00
+              - text:    
+              - link "SABER MAIS" [ref=e400] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/9188/apartamento-2-quartos-castell-di-indaia-gonzaga-santos/
+          - generic [ref=e403]:
+            - link [ref=e405] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/9284/apartamento-2-quartos-maxime-park-ponta-da-praia-santos/
+            - generic [ref=e407]:
+              - generic [ref=e408]:
+                - link "Apartamento 2 Quartos Ponta Da Praia 84m²" [ref=e409] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9284/apartamento-2-quartos-maxime-park-ponta-da-praia-santos/
+                  - heading "Apartamento 2 Quartos Ponta Da Praia 84m²" [level=3] [ref=e410]
+                - link "Ponta Da Praia - Santos/Sp" [ref=e411] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9284/apartamento-2-quartos-maxime-park-ponta-da-praia-santos/
+                  - paragraph [ref=e412]: Ponta Da Praia - Santos/Sp
+                - paragraph [ref=e413]: "Cód.: 9284"
+              - button "" [ref=e414] [cursor=pointer]:
+                - generic [ref=e415]: 
+              - generic [ref=e416]:
+                - generic [ref=e417]:
+                  - generic [ref=e418]: 
+                  - generic [ref=e419]: "2"
+                  - generic [ref=e420]: Quartos
+                - generic [ref=e421]:
+                  - generic [ref=e422]: 
+                  - generic [ref=e423]: "2"
+                  - generic [ref=e424]: Suítes
+                - generic [ref=e425]:
+                  - generic [ref=e426]: 
+                  - generic [ref=e427]: "1"
+                  - generic [ref=e428]: Vaga
+                - generic [ref=e429]:
+                  - generic [ref=e430]: 
+                  - generic [ref=e431]: 84m²
+                  - generic [ref=e432]: Privat.
+              - generic [ref=e433]:
+                - generic [ref=e435]:
+                  - text: Venda
+                  - generic [ref=e436]: R$ 1.210.750,00
+                - generic [ref=e437]:
+                  - generic [ref=e438]: + Condomínio R$ 1.100,00
+                  - generic [ref=e439]: + IPTU R$ 501,00
+              - text:    
+              - link "SABER MAIS" [ref=e440] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/9284/apartamento-2-quartos-maxime-park-ponta-da-praia-santos/
+          - generic [ref=e443]:
+            - link [ref=e445] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/9593/apartamento-3-quartos-gonzaga-santos/
+            - generic [ref=e447]:
+              - generic [ref=e448]:
+                - link "Apartamento 3 Quartos Gonzaga 170m²" [ref=e449] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9593/apartamento-3-quartos-gonzaga-santos/
+                  - heading "Apartamento 3 Quartos Gonzaga 170m²" [level=3] [ref=e450]
+                - link "Gonzaga - Santos/Sp" [ref=e451] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/9593/apartamento-3-quartos-gonzaga-santos/
+                  - paragraph [ref=e452]: Gonzaga - Santos/Sp
+                - paragraph [ref=e453]: "Cód.: 9593"
+              - button "" [ref=e454] [cursor=pointer]:
+                - generic [ref=e455]: 
+              - generic [ref=e456]:
+                - generic [ref=e457]:
+                  - generic [ref=e458]: 
+                  - generic [ref=e459]: "3"
+                  - generic [ref=e460]: Quartos
+                - generic [ref=e461]:
+                  - generic [ref=e462]: 
+                  - generic [ref=e463]: "1"
+                  - generic [ref=e464]: Suíte
+                - generic [ref=e465]:
+                  - generic [ref=e466]: 
+                  - generic [ref=e467]: "2"
+                  - generic [ref=e468]: Vagas
+                - generic [ref=e469]:
+                  - generic [ref=e470]: 
+                  - generic [ref=e471]: 170m²
+                  - generic [ref=e472]: Privat.
+              - generic [ref=e473]:
+                - generic [ref=e475]:
+                  - text: Venda
+                  - generic [ref=e476]: R$ 1.100.000,00
+                - generic [ref=e477]:
+                  - generic [ref=e478]: + Condomínio R$ 1.780,00
+                  - generic [ref=e479]: + IPTU R$ 420,00
+              - text:    
+              - link "SABER MAIS" [ref=e480] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/9593/apartamento-3-quartos-gonzaga-santos/
+          - generic [ref=e483]:
+            - link [ref=e485] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/13852/apartamento-3-quartos-boqueirao-santos/
+            - generic [ref=e487]:
+              - generic [ref=e488]:
+                - link "Apartamento 3 Quartos Boqueirão 163m²" [ref=e489] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/13852/apartamento-3-quartos-boqueirao-santos/
+                  - heading "Apartamento 3 Quartos Boqueirão 163m²" [level=3] [ref=e490]
+                - link "Boqueirão - Santos/Sp" [ref=e491] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/13852/apartamento-3-quartos-boqueirao-santos/
+                  - paragraph [ref=e492]: Boqueirão - Santos/Sp
+                - paragraph [ref=e493]: "Cód.: 13852"
+              - button "" [ref=e494] [cursor=pointer]:
+                - generic [ref=e495]: 
+              - generic [ref=e496]:
+                - generic [ref=e497]:
+                  - generic [ref=e498]: 
+                  - generic [ref=e499]: "3"
+                  - generic [ref=e500]: Quartos
+                - generic [ref=e501]:
+                  - generic [ref=e502]: 
+                  - generic [ref=e503]: "1"
+                  - generic [ref=e504]: Suíte
+                - generic [ref=e505]:
+                  - generic [ref=e506]: 
+                  - generic [ref=e507]: "2"
+                  - generic [ref=e508]: Vagas
+                - generic [ref=e509]:
+                  - generic [ref=e510]: 
+                  - generic [ref=e511]: 163m²
+                  - generic [ref=e512]: Privat.
+              - generic [ref=e513]:
+                - generic [ref=e515]:
+                  - text: Venda
+                  - generic [ref=e516]: R$ 1.300.000,00
+                - generic [ref=e517]:
+                  - generic [ref=e518]: + Condomínio R$ 2.190,00
+                  - generic [ref=e519]: + IPTU R$ 556,00
+              - text:    
+              - link "SABER MAIS" [ref=e520] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/13852/apartamento-3-quartos-boqueirao-santos/
+          - generic [ref=e523]:
+            - link [ref=e525] [cursor=pointer]:
+              - /url: https://primesantosimoveis.com.br/imovel/3405/apartamento-4-quartos-ponta-da-praia-santos/
+            - generic [ref=e527]:
+              - generic [ref=e528]:
+                - link "Apartamento 4 Quartos Ponta Da Praia 188m²" [ref=e529] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/3405/apartamento-4-quartos-ponta-da-praia-santos/
+                  - heading "Apartamento 4 Quartos Ponta Da Praia 188m²" [level=3] [ref=e530]
+                - link "Ponta Da Praia - Santos/Sp" [ref=e531] [cursor=pointer]:
+                  - /url: https://primesantosimoveis.com.br/imovel/3405/apartamento-4-quartos-ponta-da-praia-santos/
+                  - paragraph [ref=e532]: Ponta Da Praia - Santos/Sp
+                - paragraph [ref=e533]: "Cód.: 3405"
+              - button "" [ref=e534] [cursor=pointer]:
+                - generic [ref=e535]: 
+              - generic [ref=e536]:
+                - generic [ref=e537]:
+                  - generic [ref=e538]: 
+                  - generic [ref=e539]: "4"
+                  - generic [ref=e540]: Quartos
+                - generic [ref=e541]:
+                  - generic [ref=e542]: 
+                  - generic [ref=e543]: "2"
+                  - generic [ref=e544]: Suítes
+                - generic [ref=e545]:
+                  - generic [ref=e546]: 
+                  - generic [ref=e547]: "2"
+                  - generic [ref=e548]: Vagas
+                - generic [ref=e549]:
+                  - generic [ref=e550]: 
+                  - generic [ref=e551]: 188m²
+                  - generic [ref=e552]: Privat.
+              - generic [ref=e553]:
+                - generic [ref=e555]:
+                  - text: Venda
+                  - generic [ref=e556]: R$ 1.280.000,00
+                - generic [ref=e557]:
+                  - generic [ref=e558]: + Condomínio R$ 1.600,00
+                  - generic [ref=e559]: + IPTU R$ 475,00
+              - text:    
+              - link "SABER MAIS" [ref=e560] [cursor=pointer]:
+                - /url: https://primesantosimoveis.com.br/imovel/3405/apartamento-4-quartos-ponta-da-praia-santos/
+      - generic [ref=e563]:
+        - heading "Ainda não é o que procurava?" [level=2] [ref=e564]
+        - heading "Nós podemos encontrar um lugar que combina com você!" [level=3] [ref=e565]
+        - link "ENCONTRE MEU IMÓVEL" [ref=e566] [cursor=pointer]:
+          - /url: /encontre-meu-imovel
+    - generic [ref=e571]:
+      - link "" [ref=e572] [cursor=pointer]:
+        - /url: https://www.facebook.com/sharer/sharer.php?u=https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/
+        - generic [ref=e574]: 
+      - link "" [ref=e575] [cursor=pointer]:
+        - /url: https://twitter.com/intent/tweet?text=https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/
+        - generic [ref=e577]: 
+      - link "" [ref=e578] [cursor=pointer]:
+        - /url: https://www.linkedin.com/shareArticle?mini=true&url=https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/&title=
+        - generic [ref=e580]: 
+      - link "" [ref=e581] [cursor=pointer]:
+        - /url: https://api.whatsapp.com/send?text=https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/
+        - generic [ref=e583]: 
+      - generic [ref=e586] [cursor=pointer]: 
+      - generic [ref=e589] [cursor=pointer]: 
+    - generic [ref=e590]:
+      - generic [ref=e593]:
+        - generic [ref=e594]:
+          - link "" [ref=e595] [cursor=pointer]:
+            - /url: https://www.facebook.com/primesantosimoveis/
+            - generic [ref=e596]: 
+          - link "" [ref=e597] [cursor=pointer]:
+            - /url: https://www.instagram.com/primesantosimoveis/
+            - generic [ref=e598]: 
+        - paragraph [ref=e600]:
+          - generic [ref=e601]: 
+          - link "Área do Cliente" [ref=e602] [cursor=pointer]:
+            - /url: https://primesantosimoveis.com.br/area-do-cliente
+      - generic [ref=e604]:
+        - generic [ref=e605]:
+          - generic [ref=e606]:
+            - paragraph [ref=e607]: QUERO ALUGAR
+            - paragraph [ref=e608]:
+              - link "Residencial" [ref=e609] [cursor=pointer]:
+                - /url: /aluguel/tipo/cidadebairro/?categoriagrupo=Residencial
+            - paragraph [ref=e610]:
+              - link "Comercial" [ref=e611] [cursor=pointer]:
+                - /url: /aluguel/tipo/cidadebairro/?categoriagrupo=Comercial
+            - paragraph [ref=e612]:
+              - link "Encontre Meu Imóvel" [ref=e613] [cursor=pointer]:
+                - /url: /encontre-meu-imovel/
+            - paragraph [ref=e614]:
+              - link "Cadastro Locação" [ref=e615] [cursor=pointer]:
+                - /url: /cadastro/
+          - generic [ref=e616]:
+            - paragraph [ref=e617]: QUERO COMPRAR
+            - paragraph [ref=e618]:
+              - link "Residencial" [ref=e619] [cursor=pointer]:
+                - /url: /venda/tipo/cidadebairro/?categoriagrupo=Residencial
+            - paragraph [ref=e620]:
+              - link "Comercial" [ref=e621] [cursor=pointer]:
+                - /url: /venda/tipo/cidadebairro/?categoriagrupo=Comercial
+            - paragraph [ref=e622]:
+              - link "Lançamento" [ref=e623] [cursor=pointer]:
+                - /url: /lancamento/tipo/cidadebairro/
+            - paragraph [ref=e624]:
+              - link "Encontre Meu Imóvel" [ref=e625] [cursor=pointer]:
+                - /url: /encontre-meu-imovel/
+            - paragraph [ref=e626]:
+              - link "Simular Financiamento" [ref=e627] [cursor=pointer]:
+                - /url: /simulador/
+          - generic [ref=e628]:
+            - paragraph [ref=e629]: PROPRIETÁRIOS
+            - paragraph [ref=e630]:
+              - link "Anunciar Imóvel" [ref=e631] [cursor=pointer]:
+                - /url: /anunciar-imovel/
+            - paragraph [ref=e632]:
+              - link "Extrato Proprietário" [ref=e633] [cursor=pointer]:
+                - /url: /area-do-cliente/
+            - paragraph [ref=e634]:
+              - link "Prestação de Contas" [ref=e635] [cursor=pointer]:
+                - /url: /area-do-cliente/
+          - generic [ref=e636]:
+            - paragraph [ref=e637]: INQUILINOS
+            - paragraph [ref=e638]:
+              - link "Desocupação do imóvel" [ref=e639] [cursor=pointer]:
+                - /url: /area-do-cliente/
+            - paragraph [ref=e640]:
+              - link "Rateio e fundo de reserva" [ref=e641] [cursor=pointer]:
+                - /url: /area-do-cliente/
+            - paragraph [ref=e642]:
+              - link "2ª Via de Boleto" [ref=e643] [cursor=pointer]:
+                - /url: /area-do-cliente/
+            - paragraph [ref=e644]:
+              - link "Reparos no imóvel" [ref=e645] [cursor=pointer]:
+                - /url: /area-do-cliente/
+        - link "Nosso endereço  Helbor Office Vila Rica - Av. Conselheiro Nébias, 754 - Loja térrea Boqueirão - Santos - SP, 11045-002" [ref=e650] [cursor=pointer]:
+          - /url: https://www.google.com/maps/dir/-22.7966453,-43.182789/Helbor+Offices+Vila+Rica+-+Av.+Conselheiro+N%C3%A9bias,+754+-+756+-+Boqueir%C3%A3o,+Santos+-+SP,+11045-002/@-23.1862253,-47.5318525,7z/data=!3m1!4b1!4m18!1m7!3m6!1s0x94ce03a9ff65e6f3:0x49f62adccdad0c26!2sHelbor+Offices+Vila+Rica!8m2!3d-23.9673283!4d-46.3243425!16s%2Fg%2F11bbrj_br1!4m9!1m1!4e1!1m5!1m1!1s0x94ce03a9ff65e6f3:0x49f62adccdad0c26!2m2!1d-46.3243425!2d-23.9673283!3e0?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D
+          - paragraph [ref=e651]: Nosso endereço
+          - paragraph [ref=e652]:
+            - generic [ref=e653]: 
+            - text: Helbor Office Vila Rica - Av. Conselheiro Nébias, 754 - Loja térrea
+            - text: Boqueirão - Santos - SP, 11045-002
+      - generic [ref=e656]:
+        - link "Imobiliária em Santos - Prime Santos" [ref=e658] [cursor=pointer]:
+          - /url: https://primesantosimoveis.com.br
+          - img "Imobiliária em Santos - Prime Santos" [ref=e659]
+        - paragraph [ref=e661]: A Prime Santos Imóveis surgiu da vontade de trazer ao mercado imobiliário um atendimento diferenciado. Com uma equipe altamente especializada e com ampla experiência profissional, conhecemos com a palma da mão as regiões onde atuamos.
+      - paragraph [ref=e666]:
+        - text: Prime Santos Imóveis. CRECI 28.512-J © 2026
+        - link "Política de privacidade" [ref=e667] [cursor=pointer]:
+          - /url: /privacidade
+        - text: "|"
+        - link "Termos de uso" [ref=e668] [cursor=pointer]:
+          - /url: /termos-de-uso
+        - link "SEO e Tráfego Pago por DDLab - Marketing de Performance" [ref=e669] [cursor=pointer]:
+          - /url: http://ddlab.com.br
+  - text: 
+  - link "Anuncie com a Prime" [ref=e670] [cursor=pointer]:
+    - /url: https://primesantosimoveis.com.br/anunciar-imovel/
+  - link "Falar com a Prime Santos no WhatsApp" [ref=e671] [cursor=pointer]:
+    - /url: https://api.whatsapp.com/send?phone=5511943992117&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20Prime%20Santos%20e%20gostaria%20de%20informa%C3%A7%C3%B5es!
+    - img [ref=e672]
+  - img [ref=e676]
+  - iframe [ref=e678]:
+    

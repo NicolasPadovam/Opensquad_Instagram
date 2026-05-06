@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Suíte Master
+    - heading "Suíte master com banheiro privativo e armários planejados" [level=2] [ref=e6]
+    - paragraph [ref=e8]:
+      - text: Banheiro privativo com box, armários planejados e mesma orientação solar do apartamento.
+      - text: Dormitórios planejados reduzem o tempo de negociação porque o comprador visualiza o imóvel pronto para morar, sem precisar orçar reformas antes de fechar.
+    - paragraph [ref=e10]: "\"Imóvel pronto para morar fecha mais rápido — o comprador já se imagina dentro.\""
+  - generic [ref=e11]:
+    - generic [ref=e12]: Prime Santos Imóveis
+    - generic [ref=e14]: Santos · SP

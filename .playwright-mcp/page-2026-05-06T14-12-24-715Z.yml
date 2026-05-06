@@ -1,0 +1,7 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: "@alexandre_padovam"
+  - generic [ref=e4]:
+    - generic [ref=e5]: Segundo Quarto
+    - heading "Segundo quarto para hóspedes ou home office" [level=2] [ref=e6]
+    - paragraph [ref=e8]: Versátil para quarto de criança, hóspedes ou escritório em casa. Compradores vindos da Capital valorizam cada vez mais um espaço dedicado ao trabalho remoto.
+  - generic [ref=e10]: "@alexandre_padovam"

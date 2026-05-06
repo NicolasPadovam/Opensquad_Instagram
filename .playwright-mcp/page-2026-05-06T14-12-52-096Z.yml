@@ -1,0 +1,26 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Lazer do Condomínio
+    - heading "Lazer completo sem custo extra de clube ou academia" [level=2] [ref=e5]
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - generic [ref=e9]: ▸
+        - text: Academia
+      - listitem [ref=e10]:
+        - generic [ref=e11]: ▸
+        - text: Piscina
+      - listitem [ref=e12]:
+        - generic [ref=e13]: ▸
+        - text: Churrasqueira
+      - listitem [ref=e14]:
+        - generic [ref=e15]: ▸
+        - text: Salão de festas
+      - listitem [ref=e16]:
+        - generic [ref=e17]: ▸
+        - text: Espaço gourmet
+      - listitem [ref=e18]:
+        - generic [ref=e19]: ▸
+        - text: Pet-friendly
+    - generic [ref=e20]: "Condomínio: R$ 1.050/mês"
+  - generic [ref=e22]: "@alexandre_padovam"

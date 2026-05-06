@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: "@alexandre_padovam"
+  - generic [ref=e4]:
+    - generic [ref=e5]: Lazer do Condomínio
+    - heading "Lazer completo sem custo extra de clube ou academia" [level=2] [ref=e7]
+    - paragraph [ref=e9]: Imóveis com lazer completo vendem mais rápido e têm maior valor de revenda. Aqui, tudo está incluído no condomínio de R$ 1.050/mês.
+    - generic [ref=e10]:
+      - generic [ref=e13]: Academia
+      - generic [ref=e16]: Piscina
+      - generic [ref=e19]: Churrasqueira
+      - generic [ref=e22]: Salão de festas
+      - generic [ref=e25]: Espaço gourmet
+      - generic [ref=e28]: Pet-friendly
+    - generic [ref=e29]:
+      - generic [ref=e30]: Condomínio mensal
+      - generic [ref=e31]: R$ 1.050/mês
+  - generic [ref=e32]:
+    - generic [ref=e33]: Prime Santos Imóveis
+    - generic [ref=e35]: Santos · SP

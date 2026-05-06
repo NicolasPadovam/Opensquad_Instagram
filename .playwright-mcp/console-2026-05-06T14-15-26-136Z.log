@@ -1,0 +1,6 @@
+[    2150ms] TypeError: Cannot read properties of null (reading 'addEventListener')
+    at https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/:66:200
+[    2588ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36 @ https://static.hotjar.com/c/hotjar-5240032.js?sv=6:2
+[    2806ms] [LOG] TrafficSourceCookie initialized @ https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/:433
+[    3188ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 143661992860603. @ https://connect.facebook.net/en_US/fbevents.js:181
+[    4625ms] [LOG] [RDTracker] initialized @ https://primesantosimoveis.com.br/imovel/15773/apartamento-2-quartos-marape-santos/:433

@@ -1,0 +1,14 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Cozinha
+    - heading "Cozinha equipada com área de serviço separada" [level=2] [ref=e6]
+    - paragraph [ref=e8]: "Cozinha planejada com aquecedor a gás e gás canalizado. Esses detalhes fazem diferença no dia a dia: conforto operacional que o comprador sente imediatamente na visita."
+    - generic [ref=e9]:
+      - generic [ref=e12]: Aquecedor a gás
+      - generic [ref=e15]: Gás canalizado
+      - generic [ref=e18]: Área de serviço separada
+      - generic [ref=e21]: Espaço completo para lavanderia
+  - generic [ref=e22]:
+    - generic [ref=e23]: Prime Santos Imóveis
+    - generic [ref=e25]: Santos · SP
