@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+  background-color: #1B2A4A;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+}
+
+.bg-texture {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 90% 15%, rgba(201,168,76,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 90%, rgba(201,168,76,0.05) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.header {
+  position: absolute;
+  top: 64px;
+  right: 72px;
+}
+
+.handle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 0.02em;
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 140px 72px 120px;
+}
+
+.tag {
+  font-size: 24px;
+  font-weight: 500;
+  color: #C9A84C;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+.separator {
+  width: 80px;
+  height: 4px;
+  background-color: #C9A84C;
+  margin-bottom: 44px;
+}
+
+.headline {
+  font-size: 48px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-bottom: 52px;
+}
+
+.numbers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.number-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(201,168,76,0.25);
+  padding: 32px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.number-card.featured {
+  background: rgba(201,168,76,0.1);
+  border-color: #C9A84C;
+  grid-column: 1 / -1;
+}
+
+.number-value {
+  font-size: 44px;
+  font-weight: 700;
+  color: #C9A84C;
+  line-height: 1;
+}
+
+.number-card.featured .number-value {
+  font-size: 56px;
+}
+
+.number-label {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(201,168,76,0.25);
+  margin-bottom: 40px;
+}
+
+.closing-text {
+  font-size: 30px;
+  font-weight: 500;
+  color: #8A9BB8;
+  line-height: 1.6;
+}
+
+.closing-text .highlight {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.footer {
+  position: absolute;
+  bottom: 64px;
+  left: 72px;
+  right: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+
+.footer-dot {
+  width: 6px;
+  height: 6px;
+  background: #C9A84C;
+  border-radius: 50%;
+}
+</style>
+</head>
+<body>
+  <div class="bg-texture"></div>
+
+  <div class="header">
+    <span class="handle">@alexandre_padovam</span>
+  </div>
+
+  <div class="content">
+    <div class="tag">Os Números</div>
+    <div class="separator"></div>
+    <h2 class="headline">Os números deste apartamento</h2>
+
+    <div class="numbers-grid">
+      <div class="number-card featured">
+        <span class="number-value">R$ 1.099.000</span>
+        <span class="number-label">Valor do imóvel</span>
+      </div>
+      <div class="number-card">
+        <span class="number-value">90m²</span>
+        <span class="number-label">Área útil</span>
+      </div>
+      <div class="number-card">
+        <span class="number-value">R$ 1.050</span>
+        <span class="number-label">Condomínio/mês</span>
+      </div>
+      <div class="number-card">
+        <span class="number-value">R$ 387</span>
+        <span class="number-label">IPTU/mês</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <p class="closing-text">
+      Um apartamento completo, com <span class="highlight">infraestrutura de lazer</span>, vista livre e sol da manhã, em um bairro residencial consolidado de Santos. Um dos melhores <span class="highlight">custo-benefícios</span> disponíveis agora em Marapé.
+    </p>
+  </div>
+
+  <div class="footer">
+    <span class="footer-text">Prime Santos Imóveis</span>
+    <div class="footer-dot"></div>
+    <span class="footer-text">Santos · SP</span>
+  </div>
+</body>
+</html>

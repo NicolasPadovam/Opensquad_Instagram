@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+  background-color: #1B2A4A;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+}
+
+.bg-texture {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgba(201,168,76,0.1) 0%, transparent 55%),
+    radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.05) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Accent top border */
+.top-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #C9A84C;
+}
+
+.header {
+  position: absolute;
+  top: 64px;
+  right: 72px;
+}
+
+.handle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 0.02em;
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 72px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 24px;
+  font-weight: 500;
+  color: #C9A84C;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+
+.separator {
+  width: 80px;
+  height: 4px;
+  background-color: #C9A84C;
+  margin: 0 auto 48px;
+}
+
+.cta-headline {
+  font-size: 52px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.25;
+  margin-bottom: 56px;
+  max-width: 860px;
+}
+
+.cta-text {
+  font-size: 34px;
+  font-weight: 500;
+  color: #8A9BB8;
+  line-height: 1.6;
+  margin-bottom: 72px;
+  max-width: 780px;
+}
+
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: rgba(201,168,76,0.08);
+  border: 2px solid #C9A84C;
+  padding: 48px 64px;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 60px;
+}
+
+.contact-handle {
+  font-size: 44px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 0.02em;
+}
+
+.contact-divider {
+  width: 60px;
+  height: 2px;
+  background: rgba(201,168,76,0.4);
+}
+
+.contact-channels {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.channel {
+  font-size: 28px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.channel-dot {
+  width: 6px;
+  height: 6px;
+  background: #C9A84C;
+  border-radius: 50%;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 64px;
+  left: 72px;
+  right: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-handle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #C9A84C;
+}
+
+.footer-creci {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+
+.footer-brand {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+</style>
+</head>
+<body>
+  <div class="bg-texture"></div>
+  <div class="top-accent"></div>
+
+  <div class="header">
+    <span class="handle">@alexandre_padovam</span>
+  </div>
+
+  <div class="content">
+    <div class="eyebrow">Próximo passo</div>
+    <div class="separator"></div>
+    <h2 class="cta-headline">Quer conhecer este apartamento ou simular o financiamento?</h2>
+    <p class="cta-text">Me manda uma mensagem. Atendo no direct e no WhatsApp.</p>
+
+    <div class="contact-block">
+      <span class="contact-handle">@alexandre_padovam</span>
+      <div class="contact-divider"></div>
+      <div class="contact-channels">
+        <span class="channel">Direct</span>
+        <div class="channel-dot"></div>
+        <span class="channel">WhatsApp</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-left">
+      <span class="footer-handle">@alexandre_padovam</span>
+      <span class="footer-creci">CRECI 80543-F</span>
+    </div>
+    <span class="footer-brand">Prime Santos Imóveis</span>
+  </div>
+</body>
+</html>

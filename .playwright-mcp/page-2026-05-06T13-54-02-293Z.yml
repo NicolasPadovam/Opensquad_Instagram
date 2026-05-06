@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Visão Geral
+    - heading "90m² em Marapé — o bairro que reúne qualidade de vida e valor de mercado" [level=2] [ref=e6]
+    - paragraph [ref=e8]:
+      - text: 2 quartos (1 suíte), 2 banheiros, 1 vaga de garagem.
+      - text: Marapé é um bairro residencial consolidado em Santos, a menos de 10 minutos da praia e dos principais serviços.
+      - text: Imóveis nessa localização têm demanda consistente de compradores que buscam tranquilidade sem abrir mão de infraestrutura completa.
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: 90m²
+        - generic [ref=e12]: Área útil
+      - generic [ref=e13]:
+        - generic [ref=e14]: "2"
+        - generic [ref=e15]: Quartos
+      - generic [ref=e16]:
+        - generic [ref=e17]: "2"
+        - generic [ref=e18]: Banheiros
+      - generic [ref=e19]:
+        - generic [ref=e20]: "1"
+        - generic [ref=e21]: Vaga
+  - generic [ref=e22]:
+    - generic [ref=e23]: Prime Santos Imóveis
+    - generic [ref=e25]: Santos · SP

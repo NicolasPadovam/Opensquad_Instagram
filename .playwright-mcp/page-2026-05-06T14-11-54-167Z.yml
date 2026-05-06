@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - heading "90m² em Marapé — o bairro que reúne qualidade de vida e valor de mercado" [level=2] [ref=e4]
+    - paragraph [ref=e6]: Bairro residencial consolidado em Santos, a menos de 10 minutos da praia e dos principais serviços.
+    - generic [ref=e7]:
+      - generic [ref=e10]: 2 quartos (1 suíte)
+      - generic [ref=e13]: 2 banheiros
+      - generic [ref=e16]: 1 vaga de garagem
+      - generic [ref=e19]: 90m² de área útil
+  - generic [ref=e21]: "@alexandre_padovam"

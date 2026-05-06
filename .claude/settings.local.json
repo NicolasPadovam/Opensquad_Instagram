@@ -1,7 +1,23 @@
 {
   "permissions": {
     "allow": [
-      "Bash(grep -E '^v[0-9]+$')"
+      "Bash(grep -E '^v[0-9]+$')",
+      "Bash(mkdir -p \"C:/Users/Nicolas Padovan/Desktop/Opensquad/squads/imoveis-instagram/output/2026-05-05-203023/images/v1\")",
+      "Bash(mkdir -p \"C:/Users/Nicolas Padovan/Desktop/Opensquad/squads/imoveis-instagram/pipeline/data\")",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_resize",
+      "Bash(pkill -f \"http.server 8765\")",
+      "Bash(python -m http.server 8765)",
+      "Bash(curl -s \"http://localhost:8765/slide-01.html\")",
+      "Bash(taskkill /PID 10592 /F)",
+      "Bash(taskkill /PID 4108 /F)",
+      "Bash(netstat -ano)",
+      "Bash(python -m http.server 8766 --directory \"C:/Users/Nicolas Padovan/Desktop/Opensquad/squads/imoveis-instagram/output/2026-05-05-203023/images/v2\")",
+      "Bash(python -m http.server 8765 --directory \"C:/Users/Nicolas Padovan/Desktop/Opensquad/squads/imoveis-instagram/output/2026-05-05-203023/images/v2\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8765/)",
+      "PowerShell(Set-Location \"C:/Users/Nicolas Padovan/Desktop/Opensquad/squads/imoveis-instagram/output/2026-05-05-203023/images/v3\"; Start-Process python -ArgumentList \"-m\",\"http.server\",\"8765\" -WindowStyle Hidden; Start-Sleep -Seconds 3; try { $r = Invoke-WebRequest -Uri \"http://localhost:8765\" -UseBasicParsing -TimeoutSec 5; \"Server ready: $\\($r.StatusCode\\)\" } catch { \"Server check failed: $_\" })",
+      "PowerShell(Stop-Process -Name python -ErrorAction SilentlyContinue)"
     ]
   }
 }

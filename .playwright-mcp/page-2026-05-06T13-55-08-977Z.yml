@@ -1,0 +1,22 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "@alexandre_padovam"
+  - generic [ref=e3]:
+    - generic [ref=e4]: Os Números
+    - heading "Os números deste apartamento" [level=2] [ref=e6]
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: R$ 1.099.000
+        - generic [ref=e10]: Valor do imóvel
+      - generic [ref=e11]:
+        - generic [ref=e12]: 90m²
+        - generic [ref=e13]: Área útil
+      - generic [ref=e14]:
+        - generic [ref=e15]: R$ 1.050
+        - generic [ref=e16]: Condomínio/mês
+      - generic [ref=e17]:
+        - generic [ref=e18]: R$ 387
+        - generic [ref=e19]: IPTU/mês
+    - paragraph [ref=e21]: Um apartamento completo, com infraestrutura de lazer, vista livre e sol da manhã, em um bairro residencial consolidado de Santos. Um dos melhores custo-benefícios disponíveis agora em Marapé.
+  - generic [ref=e22]:
+    - generic [ref=e23]: Prime Santos Imóveis
+    - generic [ref=e25]: Santos · SP

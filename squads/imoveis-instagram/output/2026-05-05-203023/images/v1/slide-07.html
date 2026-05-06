@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+  background-color: #F5F6FA;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+}
+
+.accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #C9A84C;
+}
+
+.header {
+  position: absolute;
+  top: 64px;
+  right: 72px;
+}
+
+.handle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 0.02em;
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 140px 72px 120px;
+}
+
+.tag {
+  font-size: 24px;
+  font-weight: 500;
+  color: #C9A84C;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+.separator {
+  width: 80px;
+  height: 4px;
+  background-color: #C9A84C;
+  margin-bottom: 44px;
+}
+
+.headline {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1B2A4A;
+  line-height: 1.2;
+  margin-bottom: 48px;
+}
+
+.headline .accent {
+  color: #C9A84C;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(27,42,74,0.15);
+  margin-bottom: 40px;
+}
+
+.body-text {
+  font-size: 34px;
+  font-weight: 500;
+  color: #4A5B78;
+  line-height: 1.6;
+  margin-bottom: 48px;
+}
+
+.body-text .highlight {
+  color: #1B2A4A;
+  font-weight: 700;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.amenity {
+  background: #1B2A4A;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.amenity-dot {
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  background: #C9A84C;
+  border-radius: 50%;
+}
+
+.amenity-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.condo-badge {
+  margin-top: 40px;
+  background: #C9A84C;
+  padding: 28px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.badge-label {
+  font-size: 26px;
+  font-weight: 500;
+  color: #1B2A4A;
+}
+
+.badge-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1B2A4A;
+}
+
+.footer {
+  position: absolute;
+  bottom: 64px;
+  left: 72px;
+  right: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: #8A9BB8;
+}
+
+.footer-dot {
+  width: 6px;
+  height: 6px;
+  background: #C9A84C;
+  border-radius: 50%;
+}
+</style>
+</head>
+<body>
+  <div class="accent-bar"></div>
+
+  <div class="header">
+    <span class="handle">@alexandre_padovam</span>
+  </div>
+
+  <div class="content">
+    <div class="tag">Lazer do Condomínio</div>
+    <div class="separator"></div>
+    <h2 class="headline">
+      <span class="accent">Lazer completo</span> sem custo extra de clube ou academia
+    </h2>
+    <div class="divider"></div>
+    <p class="body-text">
+      Imóveis com <span class="highlight">lazer completo</span> vendem mais rápido e têm maior valor de revenda. Aqui, tudo está incluído no condomínio de <span class="highlight">R$ 1.050/mês</span>.
+    </p>
+    <div class="amenities-grid">
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Academia</span>
+      </div>
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Piscina</span>
+      </div>
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Churrasqueira</span>
+      </div>
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Salão de festas</span>
+      </div>
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Espaço gourmet</span>
+      </div>
+      <div class="amenity">
+        <div class="amenity-dot"></div>
+        <span class="amenity-text">Pet-friendly</span>
+      </div>
+    </div>
+    <div class="condo-badge">
+      <span class="badge-label">Condomínio mensal</span>
+      <span class="badge-value">R$ 1.050/mês</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-text">Prime Santos Imóveis</span>
+    <div class="footer-dot"></div>
+    <span class="footer-text">Santos · SP</span>
+  </div>
+</body>
+</html>
